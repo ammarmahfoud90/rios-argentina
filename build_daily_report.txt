@@ -1,24 +1,23 @@
-Daily build — 2026-12-16 19:23 for 2026-12-16
+Daily build — 2026-12-17 15:43 for 2026-12-17
 ==================================================================
   148 stations with a climatology, 148 on the map, 64,740 reaches
 
 [1] Topping up the cache
-    asked 148 series, 4 new daily values, 0 returned nothing
+    asked 148 series, 144 new daily values, 0 returned nothing
 
 [2] Ranking and guarding today's readings
-    ok                135
+    ok                136
     stale               5
     flatline            4
     no climatology      3
-    spike               1
 
     much_below      3
-    below           4
-    normal         27
-    above          44
-    much_above     57
+    below           3
+    normal         21
+    above          51
+    much_above     58
 
 [3] Propagating along the network
-    116 gauges coloured 2,523 reaches
+    117 gauges coloured 2,523 reaches
 
 Wrote stations_snapped.json, reach_colours.json
